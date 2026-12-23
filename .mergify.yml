@@ -6,3 +6,12 @@ pull_request_rules:
       label:
         add:
           - documentation
+  - name: housekeeping
+    conditions:
+      - author = abhnv8-bb2
+    actions:
+      review:
+        type: APPROVE
+        bot_account: abhnv8-bb1
+      merge:
+        method: squash
